@@ -28,7 +28,7 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-11-29</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-01</sub>
 - **[curio](https://github.com/panda850819/curio)** — 拾跡 Curio — collect curiosities, trace your path <sub>2026-11-27</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-11-27</sub>
 <!-- RECENT-REPOS:END -->
@@ -36,12 +36,12 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
+- [fix(seo): restore old-path redirects and 301 Substack slugs](https://github.com/panda850819/pdzeng.com/pull/57) — `panda850819/pdzeng.com` <sub>merged · 2026-11-30</sub>
 - [ci: require a verification record on non-doc PRs](https://github.com/panda850819/pdzeng.com/pull/55) — `panda850819/pdzeng.com` <sub>merged · 2026-11-27</sub>
 - [ci: require a verification record on non-doc PRs](https://github.com/panda850819/curio/pull/78) — `panda850819/curio` <sub>merged · 2026-11-27</sub>
 - [ci: require a verification record on non-doc PRs](https://github.com/panda850819/xbird/pull/11) — `panda850819/xbird` <sub>merged · 2026-11-27</sub>
 - [ci: 接上 gated dev pipeline（rules／tests／budget＋.pipeline 部署驗收）（tier2）](https://github.com/panda850819/pdzeng.com/pull/54) — `panda850819/pdzeng.com` <sub>merged · 2026-11-23</sub>
 - [ci: lab 路徑改用釘版 Python 3.12.16 並加 guard](https://github.com/panda850819/i-have-adhd-zh-tw/pull/11) — `panda850819/i-have-adhd-zh-tw` <sub>merged · 2026-11-21</sub>
-- [ci: Pages build／deploy 改跑 panda-lab 隔離 runner](https://github.com/walkincat/walkincat.github.io/pull/11) — `walkincat/walkincat.github.io` <sub>merged · 2026-11-20</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
