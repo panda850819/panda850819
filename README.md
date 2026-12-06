@@ -28,19 +28,19 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-05</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-06</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-04</sub>
 <!-- RECENT-REPOS:END -->
 
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
+- [fix(cli): exit quietly when stdout is closed early](https://github.com/herdrdev/herdr-core/pull/552) — `herdrdev/herdr-core` <sub>open · 2026-12-06</sub>
 - [feat(uses): /uses 頁（抽屜式工具與服務清單）（tier2）](https://github.com/panda850819/pdzeng.com/pull/62) — `panda850819/pdzeng.com` <sub>open · 2026-12-04</sub>
 - [feat(seo): 過期工商文章加橫幅＋noindex、排出 sitemap（tier2）](https://github.com/walkincat/walkincat.github.io/pull/12) — `walkincat/walkincat.github.io` <sub>merged · 2026-12-04</sub>
 - [feat(seo): Person／Article JSON-LD、llms.txt 現況、過期工商文草稿護欄（tier2）](https://github.com/panda850819/pdzeng.com/pull/61) — `panda850819/pdzeng.com` <sub>merged · 2026-12-04</sub>
 - [docs: 刪除已完成的重建計畫與 DNS 回退表、README 移除過時流程（tier1）](https://github.com/panda850819/pdzeng.com/pull/60) — `panda850819/pdzeng.com` <sub>merged · 2026-12-04</sub>
 - [文字清理：修正與程式不符的文件、刪重複段落（tier1）](https://github.com/panda850819/xbird/pull/13) — `panda850819/xbird` <sub>merged · 2026-12-04</sub>
-- [文字清理：README 去掉過時段落、刪已交付 roadmap（tier1）](https://github.com/panda850819/curio/pull/80) — `panda850819/curio` <sub>closed · 2026-12-04</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
