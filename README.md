@@ -28,19 +28,19 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-08</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-09</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-07</sub>
 <!-- RECENT-REPOS:END -->
 
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
+- [fix(seo): 舊網址 /post/<slug>.html 產生靜態導向頁（tier2）](https://github.com/walkincat/walkincat.github.io/pull/16) — `walkincat/walkincat.github.io` <sub>merged · 2026-12-08</sub>
 - [feat(seo): 標題、描述、OG、JSON-LD 職稱與 llms.txt 改成用 AI 幫公司成長的 Operator（tier2）](https://github.com/panda850819/pdzeng.com/pull/67) — `panda850819/pdzeng.com` <sub>merged · 2026-12-07</sub>
 - [feat(home): 首頁改成方向 A，hero 一句話、區塊編號、寫作區（tier2）](https://github.com/panda850819/pdzeng.com/pull/64) — `panda850819/pdzeng.com` <sub>merged · 2026-12-07</sub>
 - [fix(version): linked worktree 分支上 --version 補回 sha（tier2）](https://github.com/panda850819/xbird/pull/29) — `panda850819/xbird` <sub>merged · 2026-12-07</sub>
 - [fix(cli): 支援 xbird -v 印出版本（tier2）](https://github.com/panda850819/xbird/pull/27) — `panda850819/xbird` <sub>merged · 2026-12-07</sub>
 - [fix(graphql): keep parsed reads when X adds field-level errors](https://github.com/panda850819/xbird/pull/25) — `panda850819/xbird` <sub>merged · 2026-12-07</sub>
-- [docs: refresh README, library and testing notes after the Relay migration](https://github.com/panda850819/xbird/pull/24) — `panda850819/xbird` <sub>merged · 2026-12-07</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
