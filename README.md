@@ -28,19 +28,19 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-10</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-11</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-07</sub>
 <!-- RECENT-REPOS:END -->
 
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
-- [test(x): x-handle 防回歸只掃自己的檔案，排除同步的第三方內容（tier1）](https://github.com/panda850819/pdzeng.com/pull/89) — `panda850819/pdzeng.com` <sub>open · 2026-12-10</sub>
+- [docs(agents): 新增 AGENTS.md：改頁面用 verify-pdzeng 驗證、主 checkout 不切分支（tier1）](https://github.com/panda850819/pdzeng.com/pull/95) — `panda850819/pdzeng.com` <sub>merged · 2026-12-11</sub>
+- [chore(verify): verify-pdzeng 補齊 journey、功能地圖對齊 main（tier2）](https://github.com/panda850819/pdzeng.com/pull/93) — `panda850819/pdzeng.com` <sub>merged · 2026-12-11</sub>
+- [chore(verify): 新增 verify-pdzeng 驗證 skill（tier2）](https://github.com/panda850819/pdzeng.com/pull/91) — `panda850819/pdzeng.com` <sub>merged · 2026-12-11</sub>
+- [test(x): x-handle 防回歸只掃自己的檔案，排除同步的第三方內容（tier1）](https://github.com/panda850819/pdzeng.com/pull/89) — `panda850819/pdzeng.com` <sub>merged · 2026-12-10</sub>
 - [fix(x): X 帳號改成 pdzeng（tier2）](https://github.com/panda850819/pdzeng.com/pull/88) — `panda850819/pdzeng.com` <sub>merged · 2026-12-10</sub>
 - [style(substack): 文章頁改成編號列表＋進場動畫（tier2）](https://github.com/panda850819/pdzeng.com/pull/87) — `panda850819/pdzeng.com` <sub>merged · 2026-12-09</sub>
-- [feat(uses): 工具卡片補上官網連結與官方圖示（tier2）](https://github.com/panda850819/pdzeng.com/pull/85) — `panda850819/pdzeng.com` <sub>merged · 2026-12-09</sub>
-- [style(projects): 精選封面圖卡＋編號表格、header 加專案（tier2）](https://github.com/panda850819/pdzeng.com/pull/83) — `panda850819/pdzeng.com` <sub>merged · 2026-12-09</sub>
-- [style(about): 鬆開間距、關於 Panda；header 加工具、關掉 /work/（tier2）](https://github.com/panda850819/pdzeng.com/pull/81) — `panda850819/pdzeng.com` <sub>merged · 2026-12-09</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
