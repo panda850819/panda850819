@@ -28,19 +28,19 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-13</sub>
-- **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-07</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-14</sub>
+- **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-13</sub>
 <!-- RECENT-REPOS:END -->
 
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
-- [docs(agents): 新增 AGENTS.md：改頁面用 verify-pdzeng 驗證、主 checkout 不切分支（tier1）](https://github.com/panda850819/pdzeng.com/pull/95) — `panda850819/pdzeng.com` <sub>merged · 2026-12-11</sub>
-- [chore(verify): verify-pdzeng 補齊 journey、功能地圖對齊 main（tier2）](https://github.com/panda850819/pdzeng.com/pull/93) — `panda850819/pdzeng.com` <sub>merged · 2026-12-11</sub>
-- [chore(verify): 新增 verify-pdzeng 驗證 skill（tier2）](https://github.com/panda850819/pdzeng.com/pull/91) — `panda850819/pdzeng.com` <sub>merged · 2026-12-11</sub>
-- [test(x): x-handle 防回歸只掃自己的檔案，排除同步的第三方內容（tier1）](https://github.com/panda850819/pdzeng.com/pull/89) — `panda850819/pdzeng.com` <sub>merged · 2026-12-10</sub>
-- [fix(x): X 帳號改成 pdzeng（tier2）](https://github.com/panda850819/pdzeng.com/pull/88) — `panda850819/pdzeng.com` <sub>merged · 2026-12-10</sub>
-- [style(substack): 文章頁改成編號列表＋進場動畫（tier2）](https://github.com/panda850819/pdzeng.com/pull/87) — `panda850819/pdzeng.com` <sub>merged · 2026-12-09</sub>
+- [fix(verify-pdzeng): pdz 用固定字串比對 BUILD_ID（tier2）](https://github.com/panda850819/pdzeng.com/pull/105) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
+- [fix(worker): 沒 build 出來的 /writing/<slug> 改 301 到 Substack（tier2）](https://github.com/panda850819/pdzeng.com/pull/103) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
+- [chore: 清掉 knip 報的死 export、加 knip.json 擋誤報（tier2）](https://github.com/panda850819/pdzeng.com/pull/102) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
+- [feat(cv): 中文履歷為預設、英文在 /cv/en/，TONX 職位合併成連續經歷（tier2）](https://github.com/panda850819/pdzeng.com/pull/101) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
+- [feat(cv): sync CV with the 2026-12 resume and show role highlights（tier2）](https://github.com/panda850819/pdzeng.com/pull/100) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
+- [feat(about): /work/ 案例搬進 /about/ 錨點、舊網址改 301（tier2）](https://github.com/panda850819/pdzeng.com/pull/99) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
