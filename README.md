@@ -28,19 +28,19 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
+- **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-14</sub>
 - **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-14</sub>
-- **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-13</sub>
 <!-- RECENT-REPOS:END -->
 
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
-- [fix(verify-pdzeng): pdz 用固定字串比對 BUILD_ID（tier2）](https://github.com/panda850819/pdzeng.com/pull/105) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
-- [fix(worker): 沒 build 出來的 /writing/<slug> 改 301 到 Substack（tier2）](https://github.com/panda850819/pdzeng.com/pull/103) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
-- [chore: 清掉 knip 報的死 export、加 knip.json 擋誤報（tier2）](https://github.com/panda850819/pdzeng.com/pull/102) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
-- [feat(cv): 中文履歷為預設、英文在 /cv/en/，TONX 職位合併成連續經歷（tier2）](https://github.com/panda850819/pdzeng.com/pull/101) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
-- [feat(cv): sync CV with the 2026-12 resume and show role highlights（tier2）](https://github.com/panda850819/pdzeng.com/pull/100) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
-- [feat(about): /work/ 案例搬進 /about/ 錨點、舊網址改 301（tier2）](https://github.com/panda850819/pdzeng.com/pull/99) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
+- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/walkincat/walkincat.github.io/pull/17) — `walkincat/walkincat.github.io` <sub>open · 2026-12-14</sub>
+- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/xbird/pull/36) — `panda850819/xbird` <sub>open · 2026-12-14</sub>
+- [ci: 公開 CI 註解拿掉 self-hosted 字樣（tier2）](https://github.com/panda850819/shipkey/pull/1) — `panda850819/shipkey` <sub>open · 2026-12-14</sub>
+- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/pdzeng.com/pull/115) — `panda850819/pdzeng.com` <sub>open · 2026-12-14</sub>
+- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/panda850819/pull/7) — `panda850819/panda850819` <sub>open · 2026-12-14</sub>
+- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/last30days/pull/6) — `panda850819/last30days` <sub>open · 2026-12-14</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
