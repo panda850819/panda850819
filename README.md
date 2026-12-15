@@ -28,19 +28,20 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-15</sub>
+- **[design](https://github.com/panda850819/design)** — Agent skill: end-to-end interface design flow, from brief to browser-verified build <sub>2026-12-15</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-14</sub>
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-14</sub>
 <!-- RECENT-REPOS:END -->
 
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
-- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/walkincat/walkincat.github.io/pull/17) — `walkincat/walkincat.github.io` <sub>open · 2026-12-14</sub>
-- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/xbird/pull/36) — `panda850819/xbird` <sub>open · 2026-12-14</sub>
-- [ci: 公開 CI 註解拿掉 self-hosted 字樣（tier2）](https://github.com/panda850819/shipkey/pull/1) — `panda850819/shipkey` <sub>open · 2026-12-14</sub>
-- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/pdzeng.com/pull/115) — `panda850819/pdzeng.com` <sub>open · 2026-12-14</sub>
-- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/panda850819/pull/7) — `panda850819/panda850819` <sub>open · 2026-12-14</sub>
-- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/last30days/pull/6) — `panda850819/last30days` <sub>open · 2026-12-14</sub>
+- [feat(site): Side Projects 改名、/uses 換成 Rex、/WORK 不分大小寫轉址（tier2）](https://github.com/panda850819/pdzeng.com/pull/117) — `panda850819/pdzeng.com` <sub>merged · 2026-12-15</sub>
+- [feat(site): 合作方式頁、首頁案例區與現況更新（tier2）](https://github.com/panda850819/pdzeng.com/pull/116) — `panda850819/pdzeng.com` <sub>merged · 2026-12-15</sub>
+- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/walkincat/walkincat.github.io/pull/17) — `walkincat/walkincat.github.io` <sub>merged · 2026-12-14</sub>
+- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/xbird/pull/36) — `panda850819/xbird` <sub>merged · 2026-12-14</sub>
+- [ci: 公開 CI 註解拿掉 self-hosted 字樣（tier2）](https://github.com/panda850819/shipkey/pull/1) — `panda850819/shipkey` <sub>merged · 2026-12-14</sub>
+- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/pdzeng.com/pull/115) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
