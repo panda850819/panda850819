@@ -29,19 +29,19 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 
 <!-- RECENT-REPOS:START -->
 - **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-16</sub>
-- **[design](https://github.com/panda850819/design)** — Agent skill: end-to-end interface design flow, from brief to browser-verified build <sub>2026-12-15</sub>
+- **[design](https://github.com/panda850819/design)** — Agent skill: end-to-end interface design flow, from brief to browser-verified build <sub>2026-12-16</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-14</sub>
 <!-- RECENT-REPOS:END -->
 
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
+- [feat: audience-driven page order, information kept, density gates (v0.8.1)](https://github.com/panda850819/design/pull/1) — `panda850819/design` <sub>merged · 2026-12-16</sub>
 - [feat(site): Side Projects 改名、/uses 換成 Rex、/WORK 不分大小寫轉址（tier2）](https://github.com/panda850819/pdzeng.com/pull/117) — `panda850819/pdzeng.com` <sub>merged · 2026-12-15</sub>
 - [feat(site): 合作方式頁、首頁案例區與現況更新（tier2）](https://github.com/panda850819/pdzeng.com/pull/116) — `panda850819/pdzeng.com` <sub>merged · 2026-12-15</sub>
 - [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/walkincat/walkincat.github.io/pull/17) — `walkincat/walkincat.github.io` <sub>merged · 2026-12-14</sub>
 - [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/xbird/pull/36) — `panda850819/xbird` <sub>merged · 2026-12-14</sub>
 - [ci: 公開 CI 註解拿掉 self-hosted 字樣（tier2）](https://github.com/panda850819/shipkey/pull/1) — `panda850819/shipkey` <sub>merged · 2026-12-14</sub>
-- [ci: 公開 CI 改跑 GitHub-hosted runner（tier2）](https://github.com/panda850819/pdzeng.com/pull/115) — `panda850819/pdzeng.com` <sub>merged · 2026-12-14</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
