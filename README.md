@@ -28,7 +28,8 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-17</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-18</sub>
+- **[cs329z-zh](https://github.com/panda850819/cs329z-zh)** — Stanford CS 329Z（AI 代理人）繁體中文陪讀：投影片與中文導讀並排。改編自 bohr109/cs329z-learning-notes <sub>2026-12-18</sub>
 - **[design](https://github.com/panda850819/design)** — Agent skill: end-to-end interface design flow, from brief to browser-verified build <sub>2026-12-16</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-14</sub>
 <!-- RECENT-REPOS:END -->
@@ -36,12 +37,12 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
-- [Short posts show a source card for unpreviewed links and link it separately from the post (tier2)](https://github.com/panda850819/pdzeng.com/pull/123) — `panda850819/pdzeng.com` <sub>open · 2026-12-17</sub>
+- [Publish a public site that ships no slide files and embeds Stanford's PDF](https://github.com/panda850819/cs329z-zh/pull/1) — `panda850819/cs329z-zh` <sub>merged · 2026-12-18</sub>
+- [Line up the footer's two link lists and give their links room (tier2)](https://github.com/panda850819/pdzeng.com/pull/126) — `panda850819/pdzeng.com` <sub>merged · 2026-12-18</sub>
+- [Link Instagram and Threads as Panda's profiles, and give image posts with a link a source card (tier2)](https://github.com/panda850819/pdzeng.com/pull/124) — `panda850819/pdzeng.com` <sub>merged · 2026-12-18</sub>
+- [Short posts show a source card for unpreviewed links and link it separately from the post (tier2)](https://github.com/panda850819/pdzeng.com/pull/123) — `panda850819/pdzeng.com` <sub>merged · 2026-12-17</sub>
 - [README: build before typecheck and tests on a fresh checkout (tier1)](https://github.com/panda850819/pdzeng.com/pull/122) — `panda850819/pdzeng.com` <sub>merged · 2026-12-17</sub>
 - [Whitespace-only Substack full text no longer replaces the stored copy (tier2)](https://github.com/panda850819/pdzeng.com/pull/121) — `panda850819/pdzeng.com` <sub>merged · 2026-12-17</sub>
-- [Short posts on /writing come only from Telegram; X posts are no longer synced (tier2)](https://github.com/panda850819/pdzeng.com/pull/120) — `panda850819/pdzeng.com` <sub>merged · 2026-12-17</sub>
-- [RSS feed carries the full text of Substack essays (tier2)](https://github.com/panda850819/pdzeng.com/pull/118) — `panda850819/pdzeng.com` <sub>merged · 2026-12-17</sub>
-- [feat: audience-driven page order, information kept, density gates (v0.8.1)](https://github.com/panda850819/design/pull/1) — `panda850819/design` <sub>merged · 2026-12-16</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
