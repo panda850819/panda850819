@@ -14,12 +14,12 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ## Latest writing
 
 <!-- BLOG-POSTS:START -->
-- [管理隨筆 #1：空降之後，我花兩週跟每個人 1 on 1](https://pdzeng.substack.com/p/1-1-on-1) <sub>2026-10-30</sub>
-- [一樣的午後](https://pdzeng.substack.com/p/ba5) <sub>2026-10-20</sub>
-- [29.999](https://pdzeng.substack.com/p/29999) <sub>2026-08-18</sub>
-- [龐龐 - 我們永遠的可愛寶貝](https://pdzeng.substack.com/p/0af) <sub>2026-05-23</sub>
-- [我的 AI 架構真的 Harness 嗎？](https://pdzeng.substack.com/p/ai-harness) <sub>2026-05-03</sub>
-- [很忙，但好像什麼都還沒做](https://pdzeng.substack.com/p/fd5) <sub>2026-04-06</sub>
+- [管理隨筆 #1：空降之後，我花兩週跟每個人 1 on 1](https://pdzeng.com/writing/management-notes-01-one-on-ones/) <sub>2026-10-30</sub>
+- [一樣的午後](https://pdzeng.com/writing/same-afternoon/) <sub>2026-10-20</sub>
+- [29.999](https://pdzeng.com/writing/almost-thirty/) <sub>2026-08-18</sub>
+- [龐龐 - 我們永遠的可愛寶貝](https://pdzeng.com/writing/pangpang-forever/) <sub>2026-05-23</sub>
+- [我的 AI 架構真的 Harness 嗎？](https://pdzeng.com/writing/harness-2026-04/) <sub>2026-05-03</sub>
+- [很忙，但好像什麼都還沒做](https://pdzeng.com/writing/busy-but-nothing-done-2026-feb-mar/) <sub>2026-04-06</sub>
 <!-- BLOG-POSTS:END -->
 
 <details>
@@ -28,7 +28,7 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-20</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-21</sub>
 - **[cs329z-zh](https://github.com/panda850819/cs329z-zh)** — Stanford CS 329Z（AI 代理人）繁體中文陪讀：投影片與中文導讀並排。改編自 bohr109/cs329z-learning-notes <sub>2026-12-20</sub>
 - **[design](https://github.com/panda850819/design)** — Agent skill: end-to-end interface design flow, from brief to browser-verified build <sub>2026-12-16</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-14</sub>
@@ -37,12 +37,12 @@ Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambi
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
-- [Public site: slides jump to a section's range when you click it](https://github.com/panda850819/cs329z-zh/pull/3) — `panda850819/cs329z-zh` <sub>merged · 2026-12-20</sub>
-- [Divider drag no longer sticks over the PDF or pushes the page off screen](https://github.com/panda850819/cs329z-zh/pull/2) — `panda850819/cs329z-zh` <sub>merged · 2026-12-20</sub>
-- [Publish a public site that ships no slide files and embeds Stanford's PDF](https://github.com/panda850819/cs329z-zh/pull/1) — `panda850819/cs329z-zh` <sub>merged · 2026-12-18</sub>
-- [Line up the footer's two link lists and give their links room (tier2)](https://github.com/panda850819/pdzeng.com/pull/126) — `panda850819/pdzeng.com` <sub>merged · 2026-12-18</sub>
-- [Link Instagram and Threads as Panda's profiles, and give image posts with a link a source card (tier2)](https://github.com/panda850819/pdzeng.com/pull/124) — `panda850819/pdzeng.com` <sub>merged · 2026-12-18</sub>
-- [Short posts show a source card for unpreviewed links and link it separately from the post (tier2)](https://github.com/panda850819/pdzeng.com/pull/123) — `panda850819/pdzeng.com` <sub>merged · 2026-12-17</sub>
+- [verify-pdzeng journeys fail within seconds when the local instance dies (tier1)](https://github.com/panda850819/pdzeng.com/pull/134) — `panda850819/pdzeng.com` <sub>merged · 2026-12-21</sub>
+- [Build each locale page twin from one helper and page the writing feed once (tier2)](https://github.com/panda850819/pdzeng.com/pull/133) — `panda850819/pdzeng.com` <sub>merged · 2026-12-21</sub>
+- [Deploy the blog-redirect Worker with the site on merge (tier2)](https://github.com/panda850819/pdzeng.com/pull/132) — `panda850819/pdzeng.com` <sub>merged · 2026-12-21</sub>
+- [Keep the writing-feed journey passing when the newest post is a link-only source card (tier1)](https://github.com/panda850819/pdzeng.com/pull/131) — `panda850819/pdzeng.com` <sub>merged · 2026-12-21</sub>
+- [Let /writing/ link to other people's Substacks without failing tests (tier1)](https://github.com/panda850819/pdzeng.com/pull/130) — `panda850819/pdzeng.com` <sub>merged · 2026-12-21</sub>
+- [docs(agents): put verify-pdzeng evidence under ## Verification (tier1)](https://github.com/panda850819/pdzeng.com/pull/129) — `panda850819/pdzeng.com` <sub>merged · 2026-12-21</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
