@@ -2,12 +2,12 @@
 
 I build AI-native developer tools and personal automation systems.
 
-Based in Taipei, Taiwan. I focus on tools that help coding agents move from ambiguous requests to verified delivery, then test those ideas in real projects and daily workflows.
+I'm based in Taipei, Taiwan. I focus on tools that help coding agents turn ambiguous requests into verified work. I test those tools in real projects and in my daily work.
 
 ## Selected work
 
-- **[i-have-adhd-zh-tw](https://github.com/panda850819/i-have-adhd-zh-tw)** — A skill for your coding agent to stop it from burying the answer: leads with the answer and keeps output ADHD-friendly, in Taiwanese Traditional Chinese.
-- **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun. Read, search, and publish posts from the terminal, with JSON output for scripts and agents.
+- **[i-have-adhd-zh-tw](https://github.com/panda850819/i-have-adhd-zh-tw)**. A skill that makes your coding agent put the answer first. Replies are ADHD-friendly and in Taiwanese Traditional Chinese.
+- **[xbird](https://github.com/panda850819/xbird)**. An unofficial X command-line tool that runs on Bun. You can read, search, and publish posts from the terminal. It can print JSON for scripts and agents.
 
 <sub>Retired: [Verbs](https://github.com/panda850819/verbs), [Murmur](https://github.com/panda850819/murmur)</sub>
 
