@@ -28,7 +28,7 @@ I'm based in Taipei, Taiwan. I focus on tools that help coding agents turn ambig
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-22</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-23</sub>
 - **[cs329z-zh](https://github.com/panda850819/cs329z-zh)** — Stanford CS 329Z（AI 代理人）繁體中文陪讀：投影片與中文導讀並排。改編自 bohr109/cs329z-learning-notes <sub>2026-12-22</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-22</sub>
 - **[design](https://github.com/panda850819/design)** — Agent skill: end-to-end interface design flow, from brief to browser-verified build <sub>2026-12-22</sub>
@@ -37,12 +37,12 @@ I'm based in Taipei, Taiwan. I focus on tools that help coding agents turn ambig
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
+- [fix(verify-pdzeng): every journey ends on its own; pdz refuses a bun older than 1.4（tier2）](https://github.com/panda850819/pdzeng.com/pull/138) — `panda850819/pdzeng.com` <sub>merged · 2026-12-23</sub>
+- [feat(ai-cost): report price drift from the official sources and end hung pdz journeys（tier2）](https://github.com/panda850819/pdzeng.com/pull/137) — `panda850819/pdzeng.com` <sub>merged · 2026-12-23</sub>
 - [feat(tools): compare AI subscriptions with API costs at /tools/ai-cost/（tier2）](https://github.com/panda850819/pdzeng.com/pull/136) — `panda850819/pdzeng.com` <sub>merged · 2026-12-22</sub>
 - [Add a docs-check workflow so pull requests have a check（tier2）](https://github.com/panda850819/panda850819/pull/9) — `panda850819/panda850819` <sub>merged · 2026-12-22</sub>
 - [README is easier to read on the first pass（tier1）](https://github.com/panda850819/xbird/pull/37) — `panda850819/xbird` <sub>merged · 2026-12-22</sub>
 - [Make the READMEs readable on the first pass（tier1）](https://github.com/panda850819/design/pull/2) — `panda850819/design` <sub>merged · 2026-12-22</sub>
-- [Correct how slides behave on the public site and shorten the README (tier1)](https://github.com/panda850819/cs329z-zh/pull/4) — `panda850819/cs329z-zh` <sub>merged · 2026-12-22</sub>
-- [docs(readme): make the profile introduction and project descriptions easier to read（tier1）](https://github.com/panda850819/panda850819/pull/8) — `panda850819/panda850819` <sub>merged · 2026-12-22</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
