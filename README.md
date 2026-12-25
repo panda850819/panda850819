@@ -28,7 +28,7 @@ I'm based in Taipei, Taiwan. I focus on tools that help coding agents turn ambig
 ### Recently active repos
 
 <!-- RECENT-REPOS:START -->
-- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-24</sub>
+- **[pdzeng.com](https://github.com/panda850819/pdzeng.com)** — Personal website with projects, writing, and a resume, built with Next.js. <sub>2026-12-25</sub>
 - **[cs329z-zh](https://github.com/panda850819/cs329z-zh)** — Stanford CS 329Z（AI 代理人）繁體中文陪讀：投影片與中文導讀並排。改編自 bohr109/cs329z-learning-notes <sub>2026-12-22</sub>
 - **[xbird](https://github.com/panda850819/xbird)** — Unofficial, script-friendly X CLI powered by Bun <sub>2026-12-22</sub>
 - **[design](https://github.com/panda850819/design)** — Agent skill: end-to-end interface design flow, from brief to browser-verified build <sub>2026-12-22</sub>
@@ -38,7 +38,7 @@ I'm based in Taipei, Taiwan. I focus on tools that help coding agents turn ambig
 
 <!-- RECENT-PRS:START -->
 - [Send every subscribe link to the subscribe page and say what the writing pages offer（tier2）](https://github.com/panda850819/pdzeng.com/pull/142) — `panda850819/pdzeng.com` <sub>merged · 2026-12-24</sub>
-- [feat(seo): Give search engines and AI assistants structured site data（tier2）](https://github.com/walkincat/walkincat.github.io/pull/18) — `walkincat/walkincat.github.io` <sub>open · 2026-12-24</sub>
+- [feat(seo): Give search engines and AI assistants structured site data（tier2）](https://github.com/walkincat/walkincat.github.io/pull/18) — `walkincat/walkincat.github.io` <sub>merged · 2026-12-24</sub>
 - [Make job status, results and role wording consistent across pages（tier2）](https://github.com/panda850819/pdzeng.com/pull/141) — `panda850819/pdzeng.com` <sub>merged · 2026-12-24</sub>
 - [Match the CV and About page to the LinkedIn, 104 and Cake profiles（tier2）](https://github.com/panda850819/pdzeng.com/pull/140) — `panda850819/pdzeng.com` <sub>merged · 2026-12-24</sub>
 - [fix(verify-pdzeng): every journey ends on its own; pdz refuses a bun older than 1.4（tier2）](https://github.com/panda850819/pdzeng.com/pull/138) — `panda850819/pdzeng.com` <sub>merged · 2026-12-23</sub>
