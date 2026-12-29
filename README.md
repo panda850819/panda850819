@@ -37,12 +37,12 @@ I'm based in Taipei, Taiwan. I focus on tools that help coding agents turn ambig
 ### Recent pull requests
 
 <!-- RECENT-PRS:START -->
+- [feat(gsc): read Search Console as a Google user when a service account is refused（tier3）](https://github.com/panda850819/searchkeep/pull/1) — `panda850819/searchkeep` <sub>merged · 2026-12-29</sub>
 - [Lead the README with the Design Library（tier1）](https://github.com/panda850819/design/pull/7) — `panda850819/design` <sub>merged · 2026-12-28</sub>
 - [Add a blind poster test to the library（tier2）](https://github.com/panda850819/design/pull/6) — `panda850819/design` <sub>merged · 2026-12-28</sub>
 - [Use the current skill names from emilkowalski/skills（tier1）](https://github.com/panda850819/design/pull/5) — `panda850819/design` <sub>merged · 2026-12-28</sub>
 - [Add the Design Library, with two skills tested（tier2）](https://github.com/panda850819/design/pull/3) — `panda850819/design` <sub>merged · 2026-12-28</sub>
 - [Send every subscribe link to the subscribe page and say what the writing pages offer（tier2）](https://github.com/panda850819/pdzeng.com/pull/142) — `panda850819/pdzeng.com` <sub>merged · 2026-12-24</sub>
-- [feat(seo): Give search engines and AI assistants structured site data（tier2）](https://github.com/walkincat/walkincat.github.io/pull/18) — `walkincat/walkincat.github.io` <sub>merged · 2026-12-24</sub>
 <!-- RECENT-PRS:END -->
 
 ![GitHub contribution graph](https://ghchart.rshah.org/panda850819)
